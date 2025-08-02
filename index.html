@@ -1,0 +1,110 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>IT ACADEMY DHUBRI</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body { font-family: Arial, sans-serif; margin: 0; padding: 0; background: #f5f5f5; }
+    header, footer { background-color: #006699; color: white; padding: 20px; text-align: center; }
+    nav { background-color: #004466; padding: 10px; text-align: center; }
+    nav a { color: white; margin: 0 10px; text-decoration: none; }
+    section { padding: 20px; }
+    .box { background: white; margin: 10px 0; padding: 20px; border-radius: 8px; box-shadow: 0 0 5px rgba(0,0,0,0.1); }
+    .lang-toggle { text-align: center; margin-top: 10px; }
+    .lang-toggle button { margin: 0 10px; padding: 5px 10px; }
+    .whatsapp-button { position: fixed; bottom: 20px; right: 20px; background-color: #25D366; color: white; border: none; padding: 15px; border-radius: 50%; font-size: 18px; text-decoration: none; }
+  </style>
+  <script>
+    function switchLanguage(lang) {
+      const enElements = document.querySelectorAll('.lang-en');
+      const asElements = document.querySelectorAll('.lang-as');
+      enElements.forEach(el => el.style.display = (lang === 'en') ? 'block' : 'none');
+      asElements.forEach(el => el.style.display = (lang === 'as') ? 'block' : 'none');
+    }
+  </script>
+</head>
+<body onload="switchLanguage('en')">
+
+<header>
+  <h1>IT ACADEMY DHUBRI</h1>
+  <p>College Road (West), Naya Masjid, Dhubri, Assam - 783325</p>
+</header>
+
+<div class="lang-toggle">
+  <button onclick="switchLanguage('en')">English</button>
+  <button onclick="switchLanguage('as')">অসমীয়া</button>
+</div>
+
+<nav>
+  <a href="#courses">Courses</a>
+  <a href="#register">Registration</a>
+  <a href="#verify">Verification</a>
+  <a href="#fees">Fees</a>
+  <a href="#contact">Contact</a>
+</nav>
+
+<section class="box" id="courses">
+  <div class="lang-en">
+    <h2>Our Courses</h2>
+    <ul><li>DCA</li><li>ADCA</li><li>PGDCA</li><li>Tally</li><li>DTP</li></ul>
+  </div>
+  <div class="lang-as">
+    <h2>আমাৰ পাঠ্যক্রমসমূহ</h2>
+    <ul><li>ডি চি এ</li><li>এ ডি চি এ</li><li>পি জি ডি চি এ</li><li>টেলি</li><li>ডি টি পি</li></ul>
+  </div>
+</section>
+
+<section class="box" id="register">
+  <div class="lang-en">
+    <h2>Student Registration</h2>
+    <form><input placeholder="Full Name"><input placeholder="Email"><input placeholder="Phone"><textarea placeholder="Address"></textarea><button>Register</button></form>
+  </div>
+  <div class="lang-as">
+    <h2>ছাত্ৰ পঞ্জীয়ন</h2>
+    <form><input placeholder="নাম"><input placeholder="ই-মেইল"><input placeholder="ফোন"><textarea placeholder="ঠিকনা"></textarea><button>পঞ্জীয়ন কৰক</button></form>
+  </div>
+</section>
+
+<section class="box" id="verify">
+  <div class="lang-en">
+    <h2>Certificate Verification</h2>
+    <form><input placeholder="Certificate ID"><button>Verify</button></form>
+  </div>
+  <div class="lang-as">
+    <h2>প্ৰমাণপত্ৰ যাচাই</h2>
+    <form><input placeholder="চাৰ্টিফিকেট আই.ডি."><button>যাচাই কৰক</button></form>
+  </div>
+</section>
+
+<section class="box" id="fees">
+  <div class="lang-en">
+    <h2>Course Fees</h2>
+    <ul><li>DCA - ₹3,500</li><li>ADCA - ₹6,000</li><li>PGDCA - ₹9,000</li><li>Tally - ₹3,000</li><li>DTP - ₹2,500</li></ul>
+  </div>
+  <div class="lang-as">
+    <h2>পাঠ্যক্ৰম মাচুল</h2>
+    <ul><li>ডি চি এ - ₹৩৫০০</li><li>এ ডি চি এ - ₹৬০০০</li><li>পি জি ডি চি এ - ₹৯০০০</li><li>টেলি - ₹৩০০০</li><li>ডি টি পি - ₹২৫০০</li></ul>
+  </div>
+</section>
+
+<section class="box" id="contact">
+  <div class="lang-en">
+    <h2>Contact Us</h2>
+    <p>Phone: 9954878821<br>Email: help.itacademydhubri@gmail.com<br>Hours: 9:00 AM – 5:00 PM</p>
+  </div>
+  <div class="lang-as">
+    <h2>যোগাযোগ কৰক</h2>
+    <p>ফোন: ৯৯৫৪৮৭৮৮২১<br>ই-মেইল: help.itacademydhubri@gmail.com<br>সময়: পুৱা ৯ বজাৰ পৰা ৫ বজালৈ</p>
+  </div>
+</section>
+
+<a class="whatsapp-button" href="https://wa.me/919954878821" target="_blank">💬</a>
+
+<footer>
+  <p>&copy; 2025 IT ACADEMY DHUBRI | Powered by CSC</p>
+</footer>
+
+</body>
+</html>
